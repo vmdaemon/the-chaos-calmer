@@ -1,0 +1,8 @@
+credentials.json
+credential.json
+token.json
+*.env
+.env
+__pycache__/
+*.pyc
+seen_events.json
